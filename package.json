@@ -1,0 +1,9 @@
+{
+  "name": "wake-fuzz-workshop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Beyond Unit Tests: Beginner Fuzzing with Wake 5.0 — workshop materials",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}

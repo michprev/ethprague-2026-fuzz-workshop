@@ -1,0 +1,17 @@
+[compiler.solc]
+exclude_paths = ["venv", "node_modules", ".venv"]
+include_paths = ["node_modules"]
+target_version = "0.8.20"
+
+[compiler.solc.optimizer]
+enabled = true
+runs = 200
+
+[detectors]
+exclude = []
+ignore_paths = [".venv", "venv", "node_modules"]
+exclude_paths = ["venv", "node_modules", ".venv"]
+
+[testing]
+cmd = "revm"
+

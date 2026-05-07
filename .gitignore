@@ -1,0 +1,10 @@
+.wake
+.env
+pytypes
+node_modules
+__pycache__/
+*.py[cod]
+.hypothesis/
+wake-coverage.cov
+.venv
+venv

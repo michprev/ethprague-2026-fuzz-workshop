@@ -1,0 +1,8 @@
+{
+    "wake.compiler.solc.remappings": [
+        "@openzeppelin/=node_modules/@openzeppelin/"
+    ],
+    "evenBetterToml.schema.associations": {
+        "wake.toml": "https://raw.githubusercontent.com/Ackee-Blockchain/wake/refs/heads/feat/version-5.0.0/docs/wake-schema.json"
+    }
+}
